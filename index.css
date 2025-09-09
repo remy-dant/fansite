@@ -1,0 +1,317 @@
+html,
+body,
+form,
+fieldset,
+div,
+span,
+table,
+tr,
+td,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+li {
+    margin: 0;
+    font-size: 13px;
+}
+
+body.mainbody {
+    background: #0B1C23 url('img/background.png') repeat-x;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #000000;
+
+}
+
+#mainhead1 {
+    position: relative;
+    background: url('img/head_bg.png') repeat-x;
+    width: 902px;
+    height: auto;
+}
+
+.logo {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    /* ajustez selon la taille de votre image */
+    height: auto;
+    /* ajustez selon la taille de votre image */
+    margin: 0 auto;
+}
+
+.logo-img {
+    position: absolute;
+    top: 0px;
+    /* distance du haut de grey_bg.png */
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.topmenu {
+    position: absolute;
+    white-space: nowrap;
+    border-top: 1px solid #7E8083;
+    border-bottom: 1px solid #7E8083;
+    text-align: left;
+    width: 100%;
+    color: #F0F5F8;
+    margin-top: -3px;
+}
+
+#topmenu a:link,
+#topmenu a:visited {
+    float: left;
+    display: block;
+    padding: 4px 10px 7px 10px;
+    font-size: 10px;
+    letter-spacing: -1px;
+    font-weight: bold;
+    line-height: 1px;
+    color: #ccc;
+    text-decoration: none;
+    font-weight: bold;
+    color: #F0F5F8;
+    margin-top: 2px;
+}
+
+.topmenu a:hover {
+    background: url('img/menubg_hover.png') no-repeat center center;
+    color: #fff;
+    text-align: center;
+    /* Espace entre les menu */
+    background-size: 1000%;
+}
+
+
+#bread {
+    padding: 8px 12px 0px 12px;
+    font-size: 75%;
+    color: #F0F5F8;
+    height: 16px;
+    border-bottom: 2px solid #6A6A6A;
+    text-align: left;
+    margin-top: 42px;
+}
+
+#bread a {
+    color: #F0F5F8;
+    text-decoration: underline;
+}
+
+#bread a:hover {
+    color: #F0F5F8;
+    text-decoration: underline;
+}
+
+#wrapper {
+    background: url('img/grey_bg.png') repeat-y center top;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#leftmenu {
+    float: left;
+    width: 193px;
+    margin-top: 40px;
+    margin-bottom: 0px;
+    padding-left: 4px;
+}
+
+#leftmenu h3 {
+    margin-left: 5px;
+    width: 163px;
+    border-left: 1px solid #6A6A6A;
+    border-right: 1px solid #6A6A6A;
+}
+
+h3 {
+    background: url('img/bg_h3.png') repeat-x;
+    color: #fff;
+    height: 25px;
+    padding: 10px 0 5px 15px;
+    background-color: #020E15;
+    border-top: 1px solid #7E8083;
+}
+
+#leftmenu li {
+    list-style-image: none;
+    text-align: center;
+    line-height: 35px;
+}
+
+.moduletable ul li ul li {
+    margin: 0;
+    padding: 0;
+    margin-left: 5px;
+    margin-bottom: 15px;
+}
+
+.moduletable_menu {
+    margin-bottom: 2px;
+    margin-top: -41px;
+    width: 200px;
+}
+
+.menu {
+    position: flex;
+    top: 20px;
+    width: 200px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    background: url('img/menubg.png') no-repeat;
+    text-align: center;
+    width: 180px;
+    margin-left: -35px;
+    margin-bottom: -10px;
+    /* Espace entre les menu */
+}
+
+.moduletable {
+    margin-bottom: 2px;
+    /* Mets une valeur plus petite, par exemple 8px */
+    margin-top: 20px;
+}
+
+#leftmenu li a:hover {
+    background: url('img/menubg_hover.png') no-repeat;
+
+}
+
+a:active {
+    color: white;
+    text-decoration: none;
+}
+
+li {
+
+    list-style: none;
+    padding: 5px 0;
+    display: flex;
+    margin: 0;
+    text-align: center;
+}
+
+#inner_wrapper2 {
+    width: 493px;
+    float: left;
+}
+
+#usermodL {
+    background: url(img/newsbg.png) repeat-x;
+    width: 704px;
+    float: left;
+    border-left: 1px solid #6A6A6A;
+    border-bottom: 1px solid #6A6A6A;
+    /* espace entre les deux blocs */
+    /* Ajoute une largeur si besoin */
+}
+
+#usermodLR {
+    width: 496px;
+    float: left;
+    border-left: 1px solid #6A6A6A;
+    border-right: 1px solid #6A6A6A;
+}
+
+#contentL {
+    width: 704px;
+    background: #DBDEDF;
+    padding: 0 0 10px 0px;
+    border-left: 1px solid #6A6A6A;
+    border-top: 1px solid #6A6A6A;
+    clear: left;
+    overflow: visible;
+    /* ou auto si tu veux un scroll si trop d'articles */
+    border: none;
+}
+
+#contentL h3 {
+    height: 35px;
+    border: none;
+}
+
+.componentheading {
+    height: 35px;
+    background: url(img/content_h3.png) repeat-x;
+    padding: 10px 5px 5px 15px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    width: 685px;
+    float: left;
+    border-left: 1px solid #6A6A6A;
+    border-top: 1px solid #6A6A6A;
+    border: none;
+}
+
+.small,
+.createdate,
+.modifydate {
+    color: #2F6C88;
+    font-size: 90%;
+    line-height: normal;
+    font-family: Tahoma, Arial, Helvetica, sans-serif;
+}
+
+.contentheading,
+table.moduletable th,
+legend {
+    height: 25px;
+    background: url(img/bg_h3.png) repeat-x;
+    padding: 10px 70px 5px 15px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer {
+    position: relative;
+    margin-top: auto;
+    background: url(img/footer_bg.png) repeat-x;
+    padding-bottom: 1px;
+    border-top: 1px solid #6A6A6A;
+    text-align: center;
+    color: #F0F5F8;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+@media (width <=850px) {
+    body.mainbody {
+        color: #680a0a
+    }
+}
+
+@media (width <=550px) {
+    body.mainbody {
+        color: #fff
+    }
+
+}
